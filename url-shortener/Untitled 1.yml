@@ -1,0 +1,22 @@
+info:
+  name: Untitled 1
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8082/url
+  body:
+    type: json
+    data: |-
+      {
+        "url": "https://example.com/",
+        "alias": "bruno-test-01"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
