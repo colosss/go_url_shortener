@@ -1,0 +1,26 @@
+info:
+  name: Untitled
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8082/url
+  body:
+    type: json
+    data: |-
+      {
+        "url": "https://example.com/",
+        "alias": "bruno-test-01"
+      }
+  auth:
+    type: basic
+    username: myuser
+    password: "{{process.env.HTTP_SERVER_PASSWORD}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: false
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

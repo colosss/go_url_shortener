@@ -1,0 +1,19 @@
+info:
+  name: Untitled 3
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: http://localhost:8082/url/bruno-test-01
+  auth:
+    type: basic
+    username: myuser
+    password: "{{process.env.HTTP_SERVER_PASSWORD}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

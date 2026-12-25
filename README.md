@@ -2,7 +2,8 @@
 
 Учебный проект сокращателя ссылок на Go.
 
-Запускать из корня репозитория — папки, где находится `go.mod`:
+Для запуска задайте `HTTP_SERVER_PASSWORD` в окружении и выполните команду
+из корня репозитория — папки, где находится `go.mod`:
 
 ```bash
 CONFIG_PATH=./config/local.yaml go run ./cmd/url-shortener
@@ -13,7 +14,8 @@ CONFIG_PATH=./config/local.yaml go run ./cmd/url-shortener
 SQLite создаёт файл `storage/storage.db`; папка `storage` хранится в Git
 через пустой файл `.gitkeep`, а файлы базы игнорируются.
 
-Проверка компиляции пакетов:
+Для `go test ./...` оставьте сервер запущенным на `localhost:8082` и задайте
+тот же `HTTP_SERVER_PASSWORD` в окружении тестов:
 
 ```bash
 go test ./...
